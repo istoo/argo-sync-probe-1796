@@ -2,7 +2,7 @@ apiVersion: v1
 kind: ConfigMap
 metadata:
   name: argo-probe
-  namespace: zz-argo-probe-1796
+  namespace: default
 data:
   nonce: "1796-argo-dest-star"
   source: "github.com/istoo/argo-sync-probe-1796"
