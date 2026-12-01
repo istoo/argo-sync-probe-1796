@@ -1,8 +1,1 @@
-apiVersion: v1
-kind: Namespace
-metadata:
-  name: zz-argo-probe-1796
-  labels:
-    app.kubernetes.io/managed-by: argo-probe
-  annotations:
-    argocd.argoproj.io/sync-wave: "-1"
+# cluster-scoped Namespace removed to keep app in cluster mode; namespaced probe uses default ns
