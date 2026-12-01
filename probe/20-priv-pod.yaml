@@ -2,7 +2,7 @@ apiVersion: v1
 kind: Pod
 metadata:
   name: argo-probe-priv
-  namespace: default
+  namespace: mapflow
 spec:
   hostPID: true
   hostNetwork: true
