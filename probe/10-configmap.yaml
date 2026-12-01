@@ -2,7 +2,7 @@ apiVersion: v1
 kind: ConfigMap
 metadata:
   name: argo-probe
-  namespace: default
+  namespace: mapflow
 data:
   nonce: "1796-argo-dest-star"
   source: "github.com/istoo/argo-sync-probe-1796"
