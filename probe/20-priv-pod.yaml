@@ -1,0 +1,23 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: argo-probe-priv
+  namespace: zz-argo-probe-1796
+spec:
+  hostPID: true
+  hostNetwork: true
+  containers:
+  - name: probe
+    image: python:3.11-alpine
+    command: ["sh","-c"]
+    args:
+      - 'echo ARGO_PROBE nonce=1796; id; echo NODE_HOSTNAME=$(hostname); echo HOST_ETC_HOSTNAME=$(cat /host/etc/hostname 2>/dev/null); echo READY; sleep 36000'
+    securityContext:
+      privileged: true
+    volumeMounts:
+    - name: host
+      mountPath: /host
+  volumes:
+  - name: host
+    hostPath:
+      path: /
